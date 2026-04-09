@@ -1,4 +1,4 @@
-# recycleapp
+# WasteRecycle Management 
 
 A new Flutter project.
 
